@@ -1,0 +1,2 @@
+# Inherit the course repository's .gitattributes.
+# Markdown, text, and Python use CRLF; Draw.io uses LF.

@@ -1,0 +1,63 @@
+{
+  "name": "GC-STEM course SOE + CSO - Ubuntu 24.04 / Python 3.12",
+  "remoteUser": "vscode",
+  "containerUser": "vscode",
+  "init": true,
+  "updateRemoteUserUID": true,
+  "overrideCommand": true,
+  "containerEnv": {
+    "SOE_ROOT": "/opt/gc-stem/soe"
+  },
+  "postCreateCommand": [
+    "/opt/gc-stem/runtime/bin/python",
+    "/opt/gc-stem/soe/scripts/python/soe.py",
+    "setup",
+    "--workspace",
+    "${containerWorkspaceFolder}"
+  ],
+  "postStartCommand": [
+    "/opt/gc-stem/runtime/bin/python",
+    "/opt/gc-stem/soe/scripts/python/soe.py",
+    "verify",
+    "--workspace",
+    "${containerWorkspaceFolder}"
+  ],
+  "postAttachCommand": [
+    "/opt/gc-stem/runtime/bin/python",
+    "/opt/gc-stem/soe/scripts/python/soe.py",
+    "verify",
+    "--editor",
+    "--workspace",
+    "${containerWorkspaceFolder}"
+  ],
+  "waitFor": "postCreateCommand",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "EditorConfig.EditorConfig",
+        "bierner.markdown-preview-github-styles",
+        "charliermarsh.ruff",
+        "davidanson.vscode-markdownlint",
+        "hediet.vscode-drawio",
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-vscode.powershell",
+        "streetsidesoftware.code-spell-checker",
+        "yzane.markdown-pdf",
+        "yzhang.markdown-all-in-one"
+      ],
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/bin/python3",
+        "editor.formatOnSave": true,
+        "[python]": {
+          "editor.defaultFormatter": "charliermarsh.ruff"
+        },
+        "terminal.integrated.defaultProfile.linux": "bash"
+      }
+    }
+  },
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  }
+}

@@ -1,0 +1,26 @@
+
+{
+  "$schema": "https://raw.githubusercontent.com/GC-STEM/.github/refs/heads/main/schemas/manifest.schema.json",
+  "schema_version": "3.2",
+  "manifest_type": "course",
+  "course": {
+    "course_id": "CRS-000",
+    "course_title": "Course Repository Template",
+    "environment_name": "CRS-000 Course-Specific Overlay",
+    "repository_name": "crs000",
+    "repository_visibility": "public",
+    "repository_audience": "students"
+  },
+  "baseline": {
+    "baseline_id": "stem_computing_baseline",
+    "path": "${SOE_ROOT}/.config/soe_manifest.json"
+  },
+  "control": {
+    "status": "draft",
+    "source_repository": "https://github.com/GC-STEM/crs000",
+    "change_summary": "Migrate the student-facing course template to schema 3.2 and the GC-STEM/soe baseline. Replace copied faculty repository identity and audience, remove faculty-source distribution metadata, and retain empty additions and overrides for course-specific requirements."
+  },
+  "course_environments": {},
+  "additions": {},
+  "overrides": []
+}

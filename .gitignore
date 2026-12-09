@@ -1,8 +1,8 @@
 # WARNING: Do NOT modify this file.
 # If there is a problem with it, submit a GitHub issue or pull request to fix it.
 
-.temp/
-.old/
+temp.*
+**/.optional/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
@@ -208,10 +208,12 @@ cython_debug/
 # .vscode/
 # Visual Studio Code
 .vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/mcp.json
 !.vscode/settings.json
 !.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
+!.vscode/README.md
 !.vscode/*.code-snippets
 !*.code-workspace
 # Built Visual Studio Code Extensions
@@ -326,3 +328,6 @@ http-client.private.env.json
 # .guides/
 # .project-setup/
 # .tmp/
+
+# Exclude faculty-only directories at every depth.
+**/.faculty/
