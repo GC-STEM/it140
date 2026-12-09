@@ -1,0 +1,11 @@
+Get the current year from the system date.
+
+Prompt the user for their name.
+Store the name in user_name.
+
+Prompt the user for their age.
+Store the age in user_age.
+
+Calculate birth_year by subtracting user_age from the current year.
+
+Display a greeting that includes the user's name and birth year.
