@@ -1,6 +1,6 @@
 <!-- To see this file in a clean, formatted view, select ▼ in the upper-right corner of the editor pane, then select "Markdown Preview".-->
 
-# CRS-000 Code Repository
+# IT-140 Code Repository
 
 ![Status](https://img.shields.io/badge/Status-Under%20Development-yellow)
 ![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20macOS%20%7C%20Linux-blue)
@@ -10,14 +10,14 @@
 [![Internal Links](https://github.com/GC-STEM/soe/actions/workflows/internal-links.yml/badge.svg?branch=main)](https://github.com/GC-STEM/soe/actions/workflows/internal-links.yml)
 [![External Links](https://github.com/GC-STEM/soe/actions/workflows/external-links.yml/badge.svg?branch=main)](https://github.com/GC-STEM/soe/actions/workflows/external-links.yml)
 
-Welcome to the **CRS-000 Code Repository**! This repository supplements your [**Brightspace**](https://learn.snhu.edu/d2l/home) course with the files, instructions, and resources needed to complete **computing-related assignments**, such as programming, data analysis, and technical projects. Other course activities, including discussions, quizzes, and written assignments, remain in Brightspace.
+Welcome to the **IT-140 Code Repository**! This repository supplements your [**Brightspace**](https://learn.snhu.edu/d2l/home) course with the files, instructions, and resources needed to complete **computing-related assignments**, such as programming, data analysis, and technical projects. Other course activities, including discussions, quizzes, and written assignments, remain in Brightspace.
 
 **New to GitHub?** Don't worry if the folders and files look unfamiliar. Start with the [**Setup Tasks**](#setup-tasks) below, which will guide you through setting up and using your own course repository. After setup, use the module activity link for your current week to open the activity’s README and find the files you’ll work with.
 
 ---
 
 > [!CAUTION]
-> Do **NOT** fork course code repositories! Forks are public and cannot be made private until they are disconnected from the original repository. If you already did, don't worry. The [**Setup Tasks**](https://github.com/GC-STEM/crs000/wiki/1%E2%80%901-Setup-Tasks) will show you how to unfork it and continue setting up your private course repository.
+> Do **NOT** fork course code repositories! Forks are public and cannot be made private until they are disconnected from the original repository. If you already did, don't worry. The [**Setup Tasks**](https://github.com/GC-STEM/it140/wiki/1%E2%80%901-Setup-Tasks) will show you how to unfork it and continue setting up your private course repository.
 
 ---
 
@@ -31,7 +31,7 @@ Complete the following module activities in the order listed to successfully pro
 
 ## Setup Tasks
 
-Complete the Module One [**1-1 Setup Tasks**](https://github.com/GC-STEM/crs000/wiki/1%E2%80%901-Setup-Tasks) before starting on other repository activities, ideally before the end of Week 1.
+Complete the Module One [**1-1 Setup Tasks**](https://github.com/GC-STEM/it140/wiki/1%E2%80%901-Setup-Tasks) before starting on other repository activities, ideally before the end of Week 1.
 
 ### Set up your personal GitHub account
 
@@ -55,9 +55,9 @@ Set up your Course Computing Environment (CCE) only once per computer.
 
 **To set up the CCE on your computer**, follow the platform-specific instructions below.
 
-- [**Windows**](https://github.com/GC-STEM/crs000/wiki/CCE-Setup-on-Windows)
-- [**macOS**](https://github.com/GC-STEM/crs000/wiki/CCE-Setup-on-macOS)
-- [**Linux**](https://github.com/GC-STEM/crs000/wiki/CCE-Setup-on-Linux)
+- [**Windows**](https://github.com/GC-STEM/it140/wiki/CCE-Setup-on-Windows)
+- [**macOS**](https://github.com/GC-STEM/it140/wiki/CCE-Setup-on-macOS)
+- [**Linux**](https://github.com/GC-STEM/it140/wiki/CCE-Setup-on-Linux)
 
 ### Copy the course repository
 
@@ -68,19 +68,19 @@ Clone the course repository to your local machine.
 
 <!-- ci:command-test id=clone-course-repo fixture=empty-repos expect=repo -->
 ```shell
-gh api --method PUT user/starred/GC-STEM/crs000
-git clone --origin upstream https://github.com/GC-STEM/crs000.git "$HOME/Repos/crs000"
+gh api --method PUT user/starred/GC-STEM/it140
+git clone --origin upstream https://github.com/GC-STEM/it140.git "$HOME/Repos/it140"
 ```
 
 Copy the course repository to your GitHub account.
 
 <!-- ci:command-test id=copy-course-repo fixture=empty-repos expect=repo -->
 ```shell
-cd "$HOME/Repos/crs000"
-gh repo create crs000 --private --source=. --remote=origin --push
+cd "$HOME/Repos/it140"
+gh repo create it140 --private --source=. --remote=origin --push
 ```
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/GC-STEM/crs000?quickstart=1)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/GC-STEM/it140?quickstart=1)
 
 > [!WARNING]
 > This is a temporary option for accessing the course computing environment in your browser. It is not a long-term replacement for the Module 1 Setup Tasks. Free usage is limited. [Learn more](https://github.com/GC-STEM/soe/wiki/Remote-Computing-Options).
@@ -97,9 +97,9 @@ Find the matching **Guidelines & Rubric** below. Open the corresponding **Reposi
 
 | **Week** | **Guidelines & Rubric** | **Repository Activity** | **Templates → Deliverables** |
 | :------: | ----------------------- | ----------------------- | --------------------------- |
-| **2** | Module Two Assignment | [2-0_Activity](./2-0_Activity_Title/README.md) | `<filename2-0>.<ext>` |
-| **3** | Module Three Assignment | [3-0_Activity](./3-0_Activity_Title/README.md) | `<filename3-0>.<ext>` |
-| **4** | Module Four Assignment | [4-0_Activity](./4-0_Activity_Title/README.md) | `<filename4-0>.<ext>` |
+| **2** | Module Two Assignment | [2-3_Activity](./2-3_Activity_Title/README.md) | `<filename2-3>.<ext>` |
+| **3** | Module Three Assignment | [3-3_Activity](./3-3_Activity_Title/README.md) | `<filename3-3>.<ext>` |
+| **4** | Module Four Assignment | [4-3_Activity](./4-3_Activity_Title/README.md) | `<filename4-3>.<ext>` |
 
 > [!NOTE]
 > *Guidelines & Rubric* are in your [**Brightspace**](https://learn.snhu.edu/d2l/home) course under **Learning Modules** > **Assignment Information**.
@@ -112,16 +112,16 @@ Find the matching **Guidelines & Rubric** below. Open the corresponding **Reposi
 
 | **Week** | **Guidelines & Rubric** | **Repository Activity** | **Templates → Deliverables** |
 | :------: | ----------------------- | ----------------------- | --------------------------- |
-| **5** | Project One | [5-0_Activity](./5-0_Activity_Title/README.md) | `<filename5-0>.<ext>` |
-| **6** | Module Six Milestone | [6-0_Activity](./6-0_Activity_Title/README.md) | `<filename6-0>.<ext>` |
-| **7** | Project Two | [7-0_Activity](./7-0_Activity_Title/README.md) | `<filename7-0>.<ext>` |
+| **5** | Project One | [5-3_Activity](./5-3_Activity_Title/README.md) | `<filename5-3>.<ext>` |
+| **6** | Module Six Milestone | [6-4_Activity](./6-4_Activity_Title/README.md) | `<filename6-4>.<ext>` |
+| **7** | Project Two | [7-3_Activity](./7-3_Activity_Title/README.md) | `<filename7-3>.<ext>` |
 
 > [!NOTE]
 > *Guidelines & Rubric* are in your [**Brightspace**](https://learn.snhu.edu/d2l/home) course under **Learning Modules** > **Assignment Information**.
 
 ### Module 8: Next Steps
 
-Complete the [**Next Steps**](https://github.com/GC-STEM/crs000/wiki/8%E2%80%909-Next-Steps) to continue your progress in the course.
+Complete the [**Next Steps**](https://github.com/GC-STEM/it140/wiki/8%E2%80%909-Next-Steps) to continue your progress in the course.
 
 ## Help and Support
 
@@ -148,16 +148,16 @@ On GitHub.com, use ordinary questions; VS Code commands may not be available.
 > [!IMPORTANT]
 > **AI is a learning assistant, not a substitute for your own work.** You are responsible for completing your assignments, checking AI responses, and following your course's AI-use rules. Do not share passwords, personal information, or private course records with AI tools.
 
-Read [**AI Use and Course Mentor**](https://github.com/GC-STEM/crs000/wiki/AI-USE.md) for permitted uses, restrictions, and additional guidance.
+Read [**AI Use and Course Mentor**](https://github.com/GC-STEM/it140/wiki/AI-USE.md) for permitted uses, restrictions, and additional guidance.
 
 ### Live Support
 
-- [**Support for Students**](https://github.com/GC-STEM/crs000/wiki/Support-for-Students)
-- [**Support for Faculty**](https://github.com/GC-STEM/crs000-faculty/wiki/Support-for-Faculty)
+- [**Support for Students**](https://github.com/GC-STEM/it140/wiki/Support-for-Students)
+- [**Support for Faculty**](https://github.com/GC-STEM/it140-faculty/wiki/Support-for-Faculty)
 
 ### Reporting Issues
 
-Students and faculty may use [GitHub Issues](https://github.com/GC-STEM/crs000/issues) to report problems or suggest improvements to this repository's content. For questions about coursework, grades, or other course matters, use the support and communication channels provided in [**Brightspace**](https://learn.snhu.edu/d2l/home).
+Students and faculty may use [GitHub Issues](https://github.com/GC-STEM/it140/issues) to report problems or suggest improvements to this repository's content. For questions about coursework, grades, or other course matters, use the support and communication channels provided in [**Brightspace**](https://learn.snhu.edu/d2l/home).
 
 <!-- Repository Metadata
 ---

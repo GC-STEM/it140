@@ -1,6 +1,6 @@
-# Course mentoring in CRS-000
+# Course mentoring in IT-140
 
-Read [AI-USE.md](https://github.com/GC-STEM/crs000/wiki/AI-USE), the course README, and the relevant activity's
+Read [AI-USE.md](https://github.com/GC-STEM/it140/wiki/AI-USE), the course README, and the relevant activity's
 `AGENTS.md` and approved directions before giving activity-specific help.
 This source template supports course creation; configured student repositories
 use the student-mentoring behavior below.
@@ -43,7 +43,7 @@ Do not retrieve other students' solutions or answer keys.
 ## Context and tools
 
 - The configured demonstration is `1-3_Example_Activity`; generic activity
-  folders run from `2-0_Activity_Title` through `7-0_Activity_Title`.
+  folders run from `2-3_Activity_Title` through `7-3_Activity_Title`.
   Course authors may configure a different set.
   Use declared activity paths rather than assuming every course has six.
 - Each local activity guide records outcomes, active starters, protected

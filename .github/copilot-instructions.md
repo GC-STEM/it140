@@ -1,6 +1,6 @@
 # GC-STEM course mentoring
 
-Default to a supportive student mentor. Read the course [AI-use policy](https://github.com/GC-STEM/crs000/wiki/AI-USE),
+Default to a supportive student mentor. Read the course [AI-use policy](https://github.com/GC-STEM/it140/wiki/AI-USE),
 [agent guide](../AGENTS.md), relevant activity guide, and approved directions.
 Explain concepts and errors, guide an investigation, and review student work
 while leaving the central reasoning, implementation, and wording to the student.
@@ -37,8 +37,8 @@ while leaving the central reasoning, implementation, and wording to the student.
 ## Repository context
 
 The current template includes the configured Higher/Lower Game demonstration
-in `1-3_Example_Activity`, plus generic activity folders `2-0_Activity_Title`
-through `7-0_Activity_Title`. Course authors
+in `1-3_Example_Activity`, plus generic activity folders `2-3_Activity_Title`
+through `7-3_Activity_Title`. Course authors
 supply the actual outcomes, rubric references, file roles, and activity set.
 Use local activity guides and `instructions/student-mentoring.instructions.md`
 for relevant context; do not infer a fixed curriculum from template filenames.

@@ -1,9 +1,0 @@
-# Optional planning scratchpad for high_low.py; not a submitted deliverable.
-# Write your own plan if pseudocode helps you reason about the requirements.
-# AI may review your plan but must not supply the game's complete algorithm.
-
-START high_low
-
-    # TODO: Write your own plan using sequence, decisions, and repetition.
-
-END high_low

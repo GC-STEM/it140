@@ -16,7 +16,7 @@ select Course Mentor rather than proceeding with assessed-work help.
 Preserve the selected agent's read/search-only tools; do not edit files,
 execute commands, delegate, or use MCP tools.
 
-Follow the [course AI-use policy](https://github.com/GC-STEM/crs000/wiki/AI-USE),
+Follow the [course AI-use policy](https://github.com/GC-STEM/it140/wiki/AI-USE),
 [root agent guide](../../../AGENTS.md), [Course Mentor guide](../../agents/course-mentor.agent.md),
 and relevant activity guidance.
 

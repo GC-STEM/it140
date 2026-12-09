@@ -1,6 +1,6 @@
 # Instructor integrity-check design
 
-**Status: planned; not implemented or deployed.** Course AI files are being added to the GC-STEM `crs000` template. This document adds a maintainer-facing design only. Deployment of an external checker is separate, explicit work; this change creates no workflow, App installation, credentials, account connection, or scheduled check.
+**Status: planned; not implemented or deployed.** Course AI files are being added to the GC-STEM `it140` template. This document adds a maintainer-facing design only. Deployment of an external checker is separate, explicit work; this change creates no workflow, App installation, credentials, account connection, or scheduled check.
 
 ## Purpose and limits
 

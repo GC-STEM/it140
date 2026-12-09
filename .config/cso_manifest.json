@@ -4,10 +4,10 @@
   "schema_version": "3.2",
   "manifest_type": "course",
   "course": {
-    "course_id": "CRS-000",
+    "course_id": "IT-140",
     "course_title": "Course Repository Template",
-    "environment_name": "CRS-000 Course-Specific Overlay",
-    "repository_name": "crs000",
+    "environment_name": "IT-140 Course-Specific Overlay",
+    "repository_name": "it140",
     "repository_visibility": "public",
     "repository_audience": "students"
   },
@@ -17,7 +17,7 @@
   },
   "control": {
     "status": "draft",
-    "source_repository": "https://github.com/GC-STEM/crs000",
+    "source_repository": "https://github.com/GC-STEM/it140",
     "change_summary": "Migrate the student-facing course template to schema 3.2 and the GC-STEM/soe baseline. Replace copied faculty repository identity and audience, remove faculty-source distribution metadata, and retain empty additions and overrides for course-specific requirements."
   },
   "course_environments": {},

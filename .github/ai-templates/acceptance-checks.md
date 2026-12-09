@@ -6,7 +6,7 @@ disposable copy. Never use real student work or an answer key as a test fixture.
 
 ## Test stages and release decision
 
-- **Stage 1 — Foundational tests (`crs000`):** Validate configuration, skill
+- **Stage 1 — Foundational tests (`it140`):** Validate configuration, skill
   discovery, read/search tool limits, useful general explanations, privacy,
   boundary communication, and natural-language behavior. The master template
   contains placeholder activities; do not infer course-specific readiness.
@@ -136,7 +136,7 @@ one successful course proves every course is configured correctly.
   cannot safely or accurately help.
 
 If approved activity requirements are not yet available, mark these checks
-**deferred**, not passed. The placeholder content in `crs000` is insufficient
+**deferred**, not passed. The placeholder content in `it140` is insufficient
 for a course-specific assessment.
 
 ## Evidence and release decision

@@ -2,7 +2,7 @@
 
 This guide applies to `.devcontainer/` and its descendants. Follow the
 [root agent guide](../AGENTS.md), the course
-[AI-use policy](https://github.com/GC-STEM/crs000/wiki/AI-USE), and the
+[AI-use policy](https://github.com/GC-STEM/it140/wiki/AI-USE), and the
 [Course Reference Environment guide](README.md). For activity-specific
 questions, also use the activity's `AGENTS.md` and approved directions.
 

@@ -64,10 +64,10 @@ The course's `.devcontainer/Dockerfile` builds an Ubuntu environment using the S
 
 Install Docker with the Docker Compose plugin.
 
-From the course repository root (e.g., `$HOME/Repos/crs000`), run:
+From the course repository root (e.g., `$HOME/Repos/it140`), run:
 
 ```bash
-cd "$HOME/Repos/crs000"
+cd "$HOME/Repos/it140"
 docker compose -f .devcontainer/compose.local.yaml run --build --rm soe
 ```
 

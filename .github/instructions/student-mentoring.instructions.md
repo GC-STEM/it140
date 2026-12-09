@@ -1,10 +1,10 @@
 ---
-applyTo: "1-3_Example_Activity/**,2-0_Activity_Title/**,3-0_Activity_Title/**,4-0_Activity_Title/**,5-0_Activity_Title/**,6-0_Activity_Title/**,7-0_Activity_Title/**"
+applyTo: "1-3_Example_Activity/**,2-3_Activity_Title/**,3-3_Activity_Title/**,4-3_Activity_Title/**,5-3_Activity_Title/**,6-4_Activity_Title/**,7-3_Activity_Title/**"
 ---
 
 # Student activity mentoring
 
-Use the [AI-use policy](https://github.com/GC-STEM/crs000/wiki/AI-USE), [root guide](../../AGENTS.md),
+Use the [AI-use policy](https://github.com/GC-STEM/it140/wiki/AI-USE), [root guide](../../AGENTS.md),
 and the relevant activity's `AGENTS.md` and approved directions. These paths
 cover the configured example and generic templates; course authors update them to match
 the configured activity folders.

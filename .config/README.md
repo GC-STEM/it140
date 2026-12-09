@@ -62,7 +62,7 @@ This document explains the purpose of the `.config/` folder and its contents.
 
 ## Help and Support
 
-If you encounter configuration errors, follow your course's [Setup Tasks](https://github.com/GC-STEM/crs000/wiki/1%E2%80%901-Setup-Tasks) or contact your instructor. Do not attempt to fix configuration problems by changing these files unless instructed to do so.
+If you encounter configuration errors, follow your course's [Setup Tasks](https://github.com/GC-STEM/it140/wiki/1%E2%80%901-Setup-Tasks) or contact your instructor. Do not attempt to fix configuration problems by changing these files unless instructed to do so.
 
 ### Restore Accidentally Changed Files
 
