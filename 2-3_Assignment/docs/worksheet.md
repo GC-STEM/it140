@@ -1,4 +1,4 @@
-# {{IT-140}} {{Task Code}} | {{Task Title}}
+# IT-140 {{Task Code}} | {{Task Title}}
 
 ---
 > [!IMPORTANT]
@@ -67,7 +67,7 @@ cd "$HOME/Repos/{{it140}}"
 ## Getting Help
 
 <!--
-title: "{{IT-140}} {{Task Code}} | {{Task Title}}"
+title: "IT-140 {{Task Code}} | {{Task Title}}"
 description: "<Brief summary of what this task asks students to do and why>. This task is <Required | Optional>, <graded | ungraded>; <no submission required | one submission required>."
 document_type: "<Document Type>"
 owner: "GC-STEM, Computer Science"

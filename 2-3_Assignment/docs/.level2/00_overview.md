@@ -1,4 +1,4 @@
-# {{IT-140}} {{Task Code}} | Software Solution Overview
+# IT-140 {{Task Code}} | Software Solution Overview
 
 <!-- Provide a concise overview for a mixed technical and nontechnical audience. -->
 
@@ -68,7 +68,7 @@ course. Delete this section if references are not required.
 -->
 
 <!--
-title: "{{IT-140}} {{Task Code}} | {{Task Title}}"
+title: "IT-140 {{Task Code}} | {{Task Title}}"
 description: "A concise stakeholder-oriented overview of the software problem, users, capabilities, scope, constraints, and success criteria."
 document_type: "Software Solution Overview"
 owner: "GC-STEM, Computer Science"
