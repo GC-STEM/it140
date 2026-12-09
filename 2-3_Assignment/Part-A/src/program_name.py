@@ -1,55 +1,43 @@
 """<Summarize what the program does in one line (<73 characters)>.
 
-Inputs:
-- <List the data the program receives (type and source)>.
+Input:
+    TODO: Replace with a major input, including its type and source.
+    TODO: Replace with a major input, including its type and source.
+    TODO: Replace with a major input, including its type and source.
 
-Processing:
-- <Describe the main data transformations or decisions (1-2 sentences)>.
+Process:
+    TODO: Replace with a major processing step.
 
-Outputs:
-- <List the results produced and how they are displayed or stored>.
+Output:
+    TODO: Replace with a major output, including its type and destination.
 
 Typical usage example:
-    <Show one original set of normal input(s) and expected output>.
-
-TODO: Replace <placeholder text> with your own text. This module docstring
-      must be 100% in your own words (i.e., original).
-       - Keep lines under 73 characters per PEP 8; use line breaks as needed.
-       - Do NOT copy text or values from the course resources or other sources.
-       - Do NOT use AI tools to generate this docstring.
-       - Delete this TODO section before submitting file to the D2L.
+    TODO: Replace with the input prompt and original name-input example.
+    TODO: Replace with the input prompt and original age-input example.
+    TODO: Replace with the resulting output from those inputs.
 """
 
 # === Imports ===
-# TODO: Add any required import statements. Review zyBooks 1.19 & 8.11.
+from datetime import date
 
 
 # === Constants ===
-# TODO: Define any global constants. Review PEP8-Constants & GPySG 2.5.4.
-
-
-# === Classes ===
-# TODO: Define any classes. Review zyBooks Ch. 8.
-
-
-# === Helper Functions ===
-# TODO: Define any helper functions. Review zyBooks Ch. 5.
+CURRENT_YEAR = date.today().year  # Get current year from system as integer.
 
 
 # === Main Function ===
 def main() -> None:
     """Run the program."""
 
-    # <Step 1 of your algorithm in a complete sentence>.
-    # TODO: Add your code to input data. Review zyBooks 1.3, Basic Input.
+    # Get user input.
+    # TODO: Replace with code to get user name as a string. See zyBooks § 1.3.
+    # TODO: Replace with code to get user age as an integer. See zyBooks § 2.6.
 
-    # <Step 2 of your algorithm in a complete sentence>.
-    # TODO: Add your code to process data. Review <course resource>.
+    # Calculate user's approximate birth year.
+    # TODO: Replace with code to process data. See zyBooks 1.16 & 1.17.
 
-    # ...
-
-    # <Step N of your algorithm in a complete sentence>.
-    # TODO: Add your code to output results. Review zyBooks §1.3 & 2.7.
+    # Output personalized message with user's name and birth year.
+    # TODO: Replace with code to output formatted results. zyBooks §§ 1.3 & 2.7.
 
 
 # === Main Guard ===
@@ -58,7 +46,5 @@ if __name__ == "__main__":
 
 
 # === References ===
-# TODO: Add reference entries for any additional sources you used in APA style.
-
-# TODO: Delete unused sections and all 'TODO' comment lines, including this one,
-# before submitting this file to the [D2L Brightspace](https://learn.snhu.edu/d2l/home) assignment drop box.
+# TODO: Replace with an APA-style reference for a source you used, or delete.
+# TODO: Replace with another APA-style reference, or delete this TODO line.
