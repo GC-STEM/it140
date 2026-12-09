@@ -23,7 +23,7 @@ it or include a completed assignment solution.
 
 ## Instructor-supplied activity context
 
-- Activity: `3-3_Activity_Title`; {{AI TODO: approved activity title}}
+- Activity: `3-3_Assignment`; {{AI TODO: approved activity title}}
 - Learning outcomes: {{AI TODO: approved outcomes; do not invent them}}
 - Prerequisites and current concepts: {{AI TODO: appropriate course stage}}
 - Authoritative directions and visible rubric: {{AI TODO: references}}

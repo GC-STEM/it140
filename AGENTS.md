@@ -43,7 +43,7 @@ Do not retrieve other students' solutions or answer keys.
 ## Context and tools
 
 - The configured demonstration is `1-3_Example_Activity`; generic activity
-  folders run from `2-3_Activity_Title` through `7-3_Activity_Title`.
+  folders run from `2-3_Assignment` through `7-3_Project_Two`.
   Course authors may configure a different set.
   Use declared activity paths rather than assuming every course has six.
 - Each local activity guide records outcomes, active starters, protected

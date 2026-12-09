@@ -97,9 +97,9 @@ Find the matching **Guidelines & Rubric** below. Open the corresponding **Reposi
 
 | **Week** | **Guidelines & Rubric** | **Repository Activity** | **Templates → Deliverables** |
 | :------: | ----------------------- | ----------------------- | --------------------------- |
-| **2** | Module Two Assignment | [2-3_Activity](./2-3_Activity_Title/README.md) | `<filename2-3>.<ext>` |
-| **3** | Module Three Assignment | [3-3_Activity](./3-3_Activity_Title/README.md) | `<filename3-3>.<ext>` |
-| **4** | Module Four Assignment | [4-3_Activity](./4-3_Activity_Title/README.md) | `<filename4-3>.<ext>` |
+| **2** | Module Two Assignment | [2-3_Activity](./2-3_Assignment/README.md) | `<filename2-3>.<ext>` |
+| **3** | Module Three Assignment | [3-3_Activity](./3-3_Assignment/README.md) | `<filename3-3>.<ext>` |
+| **4** | Module Four Assignment | [4-3_Activity](./4-3_Assignment/README.md) | `<filename4-3>.<ext>` |
 
 > [!NOTE]
 > *Guidelines & Rubric* are in your [**Brightspace**](https://learn.snhu.edu/d2l/home) course under **Learning Modules** > **Assignment Information**.
@@ -112,9 +112,9 @@ Find the matching **Guidelines & Rubric** below. Open the corresponding **Reposi
 
 | **Week** | **Guidelines & Rubric** | **Repository Activity** | **Templates → Deliverables** |
 | :------: | ----------------------- | ----------------------- | --------------------------- |
-| **5** | Project One | [5-3_Activity](./5-3_Activity_Title/README.md) | `<filename5-3>.<ext>` |
-| **6** | Module Six Milestone | [6-4_Activity](./6-4_Activity_Title/README.md) | `<filename6-4>.<ext>` |
-| **7** | Project Two | [7-3_Activity](./7-3_Activity_Title/README.md) | `<filename7-3>.<ext>` |
+| **5** | Project One | [5-3_Activity](./5-3_Project_One/README.md) | `<filename5-3>.<ext>` |
+| **6** | Module Six Milestone | [6-4_Activity](./6-4_Milestone/README.md) | `<filename6-4>.<ext>` |
+| **7** | Project Two | [7-3_Activity](./7-3_Project_Two/README.md) | `<filename7-3>.<ext>` |
 
 > [!NOTE]
 > *Guidelines & Rubric* are in your [**Brightspace**](https://learn.snhu.edu/d2l/home) course under **Learning Modules** > **Assignment Information**.

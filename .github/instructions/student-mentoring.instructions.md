@@ -1,5 +1,5 @@
 ---
-applyTo: "1-3_Example_Activity/**,2-3_Activity_Title/**,3-3_Activity_Title/**,4-3_Activity_Title/**,5-3_Activity_Title/**,6-4_Activity_Title/**,7-3_Activity_Title/**"
+applyTo: "1-3_Example_Activity/**,2-3_Assignment/**,3-3_Assignment/**,4-3_Assignment/**,5-3_Project_One/**,6-4_Milestone/**,7-3_Project_Two/**"
 ---
 
 # Student activity mentoring

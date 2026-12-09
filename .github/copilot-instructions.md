@@ -37,8 +37,8 @@ while leaving the central reasoning, implementation, and wording to the student.
 ## Repository context
 
 The current template includes the configured Higher/Lower Game demonstration
-in `1-3_Example_Activity`, plus generic activity folders `2-3_Activity_Title`
-through `7-3_Activity_Title`. Course authors
+in `1-3_Example_Activity`, plus generic activity folders `2-3_Assignment`
+through `7-3_Project_Two`. Course authors
 supply the actual outcomes, rubric references, file roles, and activity set.
 Use local activity guides and `instructions/student-mentoring.instructions.md`
 for relevant context; do not infer a fixed curriculum from template filenames.

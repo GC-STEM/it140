@@ -66,8 +66,8 @@ class RepositoryTests(unittest.TestCase):
     def test_rejects_tracked_faculty_content(self) -> None:
         paths = [
             ".faculty/guide.md",
-            "2-3_Activity_Title/.faculty/solution.py",
-            "2-3_Activity_Title/docs/.faculty/answers.md",
+            "2-3_Assignment/.faculty/solution.py",
+            "2-3_Assignment/docs/.faculty/answers.md",
         ]
 
         for path in paths:

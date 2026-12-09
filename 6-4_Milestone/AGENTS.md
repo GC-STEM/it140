@@ -1,4 +1,4 @@
-# Activity mentoring: 2-3: {{AI TODO: activity title}}
+# Activity mentoring: 6-4: {{AI TODO: activity title}}
 
 This guide applies to this activity and its descendants. Read the course
 [agent guide](../AGENTS.md), [AI-use policy](https://github.com/GC-STEM/it140/wiki/AI-USE), this activity's
@@ -23,7 +23,7 @@ it or include a completed assignment solution.
 
 ## Instructor-supplied activity context
 
-- Activity: `2-3_Activity_Title`; {{AI TODO: approved activity title}}
+- Activity: `6-4_Milestone`; {{AI TODO: approved activity title}}
 - Learning outcomes: {{AI TODO: approved outcomes; do not invent them}}
 - Prerequisites and current concepts: {{AI TODO: appropriate course stage}}
 - Authoritative directions and visible rubric: {{AI TODO: references}}
